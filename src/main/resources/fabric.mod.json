@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "foxclient",
+  "version": "${version}",
+  "name": "Fox Client",
+  "description": "Fox's personal mod",
+  "authors": ["Fox"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/foxclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "com.fox.client.FoxClient"
+      }
+    ]
+  },
+  "mixins": [
+    "foxclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*"
+  }
+}
